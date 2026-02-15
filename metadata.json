@@ -1,0 +1,5 @@
+{
+  "name": "Sudoku Master Pro",
+  "description": "A high-end, modern Sudoku application featuring a clean UI, logical hints, and an AI-powered assistant for move explanations.",
+  "requestFramePermissions": []
+}
